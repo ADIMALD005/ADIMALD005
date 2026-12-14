@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Abdulmaleeq Damilare Adisa - Full-Stack Developer">
+</p>
+
 # Hi, I'm Abdulmaleeq Damilare Adisa 👋
 
 ### Full-Stack Developer | Building Ideas into Digital Solutions
